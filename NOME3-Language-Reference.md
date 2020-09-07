@@ -72,7 +72,7 @@ Defines a tunnel.
 
 ### Bezier Curve
 
-`beziercurve id ( point_idlist ) slices numSlices endbeziercurve`
+`beziercurve id (point_idlist) slices numSlices endbeziercurve`
 
 Defines a Bezier curve.
 * `point_idlist`: a list of control points of the form `point1 point2 ...`
