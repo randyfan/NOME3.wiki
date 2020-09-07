@@ -86,8 +86,8 @@ Defines a B-spline.
 * `{order}`: an integer that specifies the B-spline's order to be `{order}`
 * `point_idlist`: a list of control points of the form `point1 point2 ...`
 * `numSlices`: the number of points that will appear on the curve
-* Number of control points must be greater than or equal to {order}
-* For closed curves, control points must have at least {order} - 1 repeats
+* Number of control points must be greater than or equal to `{order}`
+* For closed curves, control points must have at least `{order}` - 1 repeats
 
 # Scene Graph
 
