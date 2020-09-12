@@ -31,7 +31,7 @@ CMAKE_TOOLCHAIN_FILE = [Vcpkg dir]/scripts/buildsystems/vcpkg.cmake
 ANTLR_EXECUTABLE = [your dir]/antlr-4.8-complete.jar
 ```
 
-Now you can click on "Configure" and "Generate" to generate a Visual Studio solution file and open it with Visual Studio.
+Now you can click on "Configure" and "Generate" to generate a Visual Studio solution file and open it with Visual Studio. Then, click Build Solution, and a NOME3.exe should appear in the Build directory.
 
 # Preparation and Compilation for Mac Users 
 This is a quick setup for new students working on Nome3 on Mac. If the below instructions do not work, please also look at the mini guide Toby Chen recently wrote: https://github.com/cyj0912/Nome3/wiki (which also contains Fedora, Ubunto, and macOS homebrew commands), or ask an experienced macOS NOME member. 
