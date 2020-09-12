@@ -1,5 +1,5 @@
 # Preparation
-This section will walk you through the steps for setting up a build environment for Nome 3 on Windows (see below for MacOS. Here is a list of the required dependencies:
+This section will walk you through the steps for setting up a build environment for Nome 3 on Windows (see below for MacOS). Here is a list of the required dependencies:
 
 - Visual Studio 2019 (https://visualstudio.microsoft.com/)
 - CMake
