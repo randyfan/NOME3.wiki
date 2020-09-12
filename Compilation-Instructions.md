@@ -23,7 +23,7 @@ vcpkg --triplet x64-windows install qt5-base openmesh
 
 # Compilation
 Open up the CMake GUI, and set it up like this:
-![alt text](snip1.jpg)
+![](https://github.com/cyj0912/Nome3/blob/master/Docs/snip1.jpg)
 
 Then click on "Add Entry" to add the following variables so that CMake can find all those libraries:
 ```
