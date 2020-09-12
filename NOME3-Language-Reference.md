@@ -89,6 +89,18 @@ Defines a B-spline.
 * Number of control points must be greater than or equal to `{order}`
 * For closed curves, control points must have at least `{order}` - 1 repeats
 
+### Torus
+
+`torus id (n r_maj r_min theta_max phi_max num_cross) endtunnel`
+
+Defines a tunnel.
+* `n`: the number of sides on a circular cross section
+* `r_maj`: the major radius 
+* `r_min`: the minor radius (tube radius) 
+# `theta_max` is specified in degrees. The cross section circle is swept starting at the x-axis and circles the z-axis by the angle theta until thetamax is reached.
+# `phi_max` is specified in degrees. 360 would result in circular cross section.  180 would be a semi-circle cross section.
+* `num_cross`: the # of cross sections
+
 # Scene Graph
 
 ### Instance
