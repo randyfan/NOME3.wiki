@@ -93,13 +93,25 @@ Defines a B-spline.
 
 `torus id (n r_maj r_min theta_max phi_max num_cross) endtunnel`
 
-Defines a tunnel.
+Defines a torus.
 * `n`: the number of sides on a circular cross section
 * `r_maj`: the major radius 
 * `r_min`: the minor radius (tube radius) 
-# `theta_max` is specified in degrees. The cross section circle is swept starting at the x-axis and circles the z-axis by the angle theta until thetamax is reached.
-# `phi_max` is specified in degrees. 360 would result in circular cross section.  180 would be a semi-circle cross section.
-* `num_cross`: the # of cross sections
+* `theta_max`: specified in degrees. The cross section circle is swept starting at the x-axis and circles the z-axis by the angle theta until thetamax is reached.
+* `phi_max`: specified in degrees. 360 would result in circular cross section.  180 would be a semi-circle cross section.
+* `num_seg`: the # of cross sections
+
+### Torus Knot
+
+`torusknot id (p q n tube_radius num_seg) endtunnel`
+
+Defines a torus knot.
+* `p`: the number of sides on a circular cross section
+* `q`: the major radius 
+* `n`: the number of sides on a circular cross section
+* `tube_radius`: radius of the cross section
+* `num_seg`: the # of cross sections
+
 
 # Scene Graph
 
