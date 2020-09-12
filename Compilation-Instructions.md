@@ -28,7 +28,7 @@ Open up the CMake GUI, and set it up like this:
 Then click on "Add Entry" to add the following variables so that CMake can find all those libraries:
 ```
 CMAKE_TOOLCHAIN_FILE = [Vcpkg dir]/scripts/buildsystems/vcpkg.cmake
-ANTLR_EXECUTABLE = _insert path to antlr-4.8-complete.jar_
+ANTLR_EXECUTABLE = [your dir]/antlr-4.8-complete.jar
 ```
 
 Now you can click on "Configure" and "Generate" to generate a Visual Studio solution file and open it with Visual Studio.
