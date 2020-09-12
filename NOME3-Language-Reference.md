@@ -167,25 +167,5 @@ Defines a color for the inside of the faces.
 Defines a color for the outside of the faces.
 * `surface_id`: the desired color
 
-### New Syntax (unstable)
 
-`surface id color (r g b) endsurface`
-
-Added `color` keyword.
-
-`(point p0 position=[$p.scl 0 0])`
-
-Parentheses are placed around commands to eliminate use of the tail keyword. The position of a point is specified explicitly with `position=` followed by the coordinate triple in square brackets (to avoid confusion).
-
-`(face f0 point_list=[p0 p1 p2])`
-
-Generators with lists of points use the `point_list=` followed by a list of points in a similar form to the coordinate triple above.
-
-```
-(mesh meh
-	(face f1 point_list=[p2 p1 p3])
-)
-```
-
-Within the mesh, subcommands are also wrapped in parentheses.
  
