@@ -91,7 +91,7 @@ Defines a B-spline.
 
 ### Torus
 
-`torus id (n r_maj r_min theta_max phi_max num_cross) endtunnel`
+`torus id (n r_maj r_min theta_max phi_max num_cross) endtorus`
 
 Defines a torus.
 * `n`: the number of sides on a circular cross section
@@ -103,7 +103,7 @@ Defines a torus.
 
 ### Torus Knot
 
-`torusknot id (p q n tube_radius num_seg) endtunnel`
+`torusknot id (p q n tube_radius num_seg) endtorusknot`
 
 Defines a torus knot.
 * `p`: the number of sides on a circular cross section
