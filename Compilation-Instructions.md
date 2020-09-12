@@ -43,7 +43,7 @@ https://github.com/cyj0912/Nome3.git --recursive
 
 Nome3 requires the most recent version of its dependencies so run:
 ```
-brew install qt
+brew install qt5
 brew install open-mesh
 brew install pugixml
 brew install cmake
