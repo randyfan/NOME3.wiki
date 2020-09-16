@@ -53,7 +53,7 @@ brew install cmake
 You'll also need to download: ANTLR parser generator (https://www.antlr.org/download/antlr-4.8-complete.jar)
 Finally, run the following commands:
 ```
-cd Nome3
+cd NOME3
 mkdir build && cd build
 cmake .. && make
 ```
