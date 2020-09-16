@@ -50,7 +50,8 @@ brew install open-mesh
 brew install pugixml
 brew install cmake
 ```
-You'll also need to download: ANTLR parser generator (https://www.antlr.org/download/antlr-4.8-complete.jar)
+You'll also need to download: ANTLR parser generator (https://www.antlr.org/download/antlr-4.8-complete.jar). Zachary informed me you can just do brew install antlr, and that should work as well.
+
 Finally, run the following commands:
 ```
 cd NOME3
