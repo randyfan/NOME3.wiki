@@ -106,8 +106,8 @@ Defines a torus.
 `torusknot id (p q n tube_radius num_seg) endtorusknot`
 
 Defines a torus knot.
-* `p`: the number of sides on a circular cross section
-* `q`: the major radius 
+* `p`: p
+* `q`: q
 * `n`: the number of sides on a circular cross section
 * `tube_radius`: radius of the cross section
 * `num_seg`: the # of cross sections
