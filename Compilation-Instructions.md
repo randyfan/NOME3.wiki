@@ -19,6 +19,7 @@ Now hopefully you are familiar with those package managers. Run the following co
 ```
 scoop install cmake
 vcpkg --triplet x64-windows install qt5-base openmesh
+git clone --recursive https://github.com/randyfan/NOME3
 ```
 
 # Compilation
