@@ -61,7 +61,7 @@ cd NOME3
 mkdir build && cd build
 cmake .. && make
 ```
-Most likely, CMake is going to complain about `Could NOT find ANTLR (missing: ANTLR_EXECUTABLE)`. If this happens, you just need to manually set `ANTLR_EXECUTABLE=<path to antlr-4.8-complete.jar>`. You can either manually edit the `CMakeCache.txt` file under your build directory, or pass it as a command line argument to CMake.
+Most likely, CMake is going to complain about `Could NOT find ANTLR (missing: ANTLR_EXECUTABLE)`. If this happens, you just need to manually set `ANTLR_EXECUTABLE=<path to antlr-4.8-complete.jar>`. You can either manually edit the `CMakeCache.txt` file under your build directory, or pass it as a command line argument to CMake. I think the command line argument is just cmake NOME3 -D ANTLR_EXECUTABLE=<path to antlr>.
 
 The above commands will create a build folder, and compile and make Nome3. This may take a few minutes so wait until the make has completed. Once it has completed, navigate to `build/Application/Binaries`. In the Binaries folder there should be a Nome3 executable. Run this program and it will open up an untitled.nom preview. From the menu bar at the top of your screen run `File/Open` and select the .nom file you would like to run. You will now be able to see your .nom instance in a 3-D display!
 
