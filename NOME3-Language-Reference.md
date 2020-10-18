@@ -50,6 +50,18 @@ Defines a circle.
 * `n`: the number of line segments
 * `ro`: the radius
 
+### Sphere
+
+`sphere id (num_sides radius num_rotation max_theta min_phi max_phi) endsphere`
+
+Defines a sphere.
+* `num_sides`: the number of line segments in the latitudinal direction
+* `radius`: the radius of the sphere
+* `num_rotation`: the number of line segments in the longitudinal direction
+* `max_theta`: the max theta of any latitude, resulting in a sliced sphere
+* `min_phi`: the min phi that determines the cutoff at the north pole of the sphere 
+* `max_phi`: the max phi that determined the cutoff at the south pole of the sphere
+
 ### Funnel
 
 `funnel id (n ro ratio h) endfunnel`
