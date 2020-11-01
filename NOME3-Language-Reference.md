@@ -21,7 +21,6 @@ Define a face from a list of points. Front face uses counter clockwise winding. 
 * `point_idlist`: a list of points of the form `point1 point2 ...`
 
 
-Define a mesh from a list of faces and polylines.
 
 ### Mesh
 
