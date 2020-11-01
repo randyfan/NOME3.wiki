@@ -129,7 +129,7 @@ Defines a torus knot.
 Creates an instance of geometry. You can optionally rotate, scale, or translate the instance.
 * `mesh_id`:  the name of the primitive object or group that will be instantiated
 * `degree`: the angle of rotation on the axes specified
-* `surface_id`: the surface color (can color generator/mesh instances, but can't color groups currently)
+* `surface_id`: the surface color 
 
 ### Surface
 
