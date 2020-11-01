@@ -19,7 +19,6 @@ Define a polyline, a chain of piecewise linear segments. You can optionally make
 
 Define a face from a list of points. Front face uses counter clockwise winding. Optionally colored.
 * `point_idlist`: a list of points of the form `point1 point2 ...`
-* `surface_id`: the name of the surface color (currently doesn't work sorry)
 
 
 Define a mesh from a list of faces and polylines.
