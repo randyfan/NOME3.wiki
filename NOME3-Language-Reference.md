@@ -173,33 +173,3 @@ Allows the user to change any numerical value in the NOME file through a slider 
 * `start`: the lower bound of the slider
 * `end`: the upper bound of the slider
 * `stepSize`: the incremental step size of the slider
-
-# Settings
-
-### Background/Foreground
-
-`background surface surface_id endbackground`
-
-Defines a color for the background of the scene in the GUI.
-* `surface_id`: the desired color
-
-
-`foreground surface surface_id endforeground`
-
-Defines a color for the foreground of the scene in the GUI.
-* `surface_id`: the desired color
-
-### Inside/Outside Faces
-
-`insidefaces surface surface_id endinsidefaces`
-
-Defines a color for the inside of the faces.
-* `surface_id`: the desired color  
-  
-`outsidefaces surface surface_id endoutsidefaces`
-
-Defines a color for the outside of the faces.
-* `surface_id`: the desired color
-
-
- 
