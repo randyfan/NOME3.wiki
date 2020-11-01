@@ -26,16 +26,15 @@ Define a face from a list of points. Front face uses counter clockwise winding. 
 
 ```
 mesh id
- face faceId1 ( point_idlist1 ) [surface surface_id1] endface
+ face faceId1 ( point_idlist1 ) endface
  ...
- face faceIdN ( point_idlistN ) [surface surface_idN] endface
+ face faceIdN ( point_idlistN ) endface
 endmesh
 ```
 
 Also creates a collection of faces, which can optionally be colored. Faces in a mesh can then be referred to in the rest of the program via a hierarchical name: `id.faceId`. Variable names must be unique within a mesh.
 * `faceId`: the name of the face
 * `point_idlist`: a list of points of the form `point1 point2 ...`
-* `surface_id`: the surface color (currently doesn't work)
 
 ### Circle
 
