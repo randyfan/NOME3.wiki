@@ -21,9 +21,6 @@ Define a face from a list of points. Front face uses counter clockwise winding. 
 * `point_idlist`: a list of points of the form `point1 point2 ...`
 * `surface_id`: the name of the surface color (currently doesn't work sorry)
 
-### Object (not implemented yet)
-
-`object id (face1 face2 polyline3...) endobject`
 
 Define a mesh from a list of faces and polylines.
 
