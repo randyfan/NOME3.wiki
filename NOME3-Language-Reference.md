@@ -118,6 +118,15 @@ Defines a torus knot.
 * `tube_radius`: radius of the cross section
 * `num_seg`: the # of cross sections
 
+### Mobius Strip
+
+`mobiusstrip id (radius twists cuts segs) endmobiusstrip`
+
+Defines a mobius strip with a specified number of twists and cuts.
+* `radius`: the width of the band. If there are multiple cuts, then `radius` = width of all sub-bands + width of all gaps between sub-bands.
+* `twists`: the number of twists in the mobius strip.
+* `cuts`: the number of cuts in the mobius strip band (cuts go parallel to the edges of the band). Gaps and sub-bands will all be of the same width. Sum of widths = `radius`.
+* `segs`: the number of segments around the band.
 
 # Scene Graph
 
