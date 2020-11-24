@@ -18,7 +18,7 @@ Now hopefully you are familiar with those package managers. Run the following co
 
 ```
 scoop install cmake
-vcpkg --triplet x64-windows install qt5-base openmesh
+vcpkg --triplet x64-windows install qt5-base openmesh (this will take awhile)
 vcpkg --triplet x64-windows install pugixml (added to instructions on 9/22)
 vcpkg --triplet x64-windows install qt5-3d (added to instructions on 9/22)
 git clone --recursive https://github.com/randyfan/NOME3
