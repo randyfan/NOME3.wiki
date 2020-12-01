@@ -95,7 +95,7 @@ Defines a B-spline.
 * Number of control points must be greater than or equal to `{order}`
 * For closed curves, control points must have at least `{order}` - 1 repeats
 
-### Torus
+### Torus (OUTDATED, SEE PROFESSOR SEQUIN'S UPDATED LANGUAGE REFERENCE)
 
 `torus id (n r_maj r_min theta_max phi_max num_cross) endtorus`
 
@@ -107,7 +107,7 @@ Defines a torus.
 * `phi_max`: specified in degrees. 360 would result in circular cross section.  180 would be a semi-circle cross section.
 * `num_seg`: the # of cross sections
 
-### Torus Knot
+### Torus Knot  (OUTDATED, SEE PROFESSOR SEQUIN'S UPDATED LANGUAGE REFERENCE)
 
 `torusknot id (p q n tube_radius num_seg) endtorusknot`
 
@@ -117,6 +117,8 @@ Defines a torus knot.
 * `n`: the number of sides on a circular cross section
 * `tube_radius`: radius of the cross section
 * `num_seg`: the # of cross sections
+***
+
 
 ### Mobius Strip
 
