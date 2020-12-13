@@ -1,5 +1,8 @@
 # Generators
 
+https://docs.google.com/document/d/15c1VIXpGUxIL3daA3pI-iYW4K5ebd3snveDFWXRpa70/edit# contains latest specs.
+
+
 ### Point
 
 `point id (x y z) endpoint`
