@@ -1,3 +1,4 @@
+# NOME3
 # Preparation
 This section will walk you through the steps for setting up a build environment for Nome 3 on Windows (see below for MacOS). Here is a list of the required dependencies:
 
@@ -33,8 +34,10 @@ To fix this, please download Qt directly:
 2. Click on "Go open source" , which leads to: https://www.qt.io/download-open-source?hsCtaTracking=9f6a2170-a938-42df-a8e2-a9f0b1d6cdce%7C6cb0de4f-9bb5-4778-ab02-bfb62735f3e5
 3. Scroll down and click "Download the Qt Online Installer"
 4. Download the installer and run it (should run automatically I think)
-5. Follow the setup instructions. However, when you to "Select Components" page, please select the follow (this is very important since 5.12.5 works):
+5. Follow the setup instructions. However, when you to "Select Components" page, please select the follow (this is very important. We choose to install Qt 5.12.5 since it works w/ NOME3):
 ![](https://github.com/randyfan/NOME3/blob/master/Docs/Qtsetup.png)
+6. Click next and complete installation. Qt should be ~40gb, so make sure you have enough storage space. 
+7. Done, move on to compilation 
 
 # Compilation
 Open up the CMake GUI, and set it up like this:
@@ -43,12 +46,14 @@ Open up the CMake GUI, and set it up like this:
 Then click on "Add Entry" to add the following variables so that CMake can find all those libraries:
 ```
 CMAKE_TOOLCHAIN_FILE = [Vcpkg dir]/scripts/buildsystems/vcpkg.cmake
-ANTLR_EXECUTABLE = [your dir]/antlr-4.8-complete.jar
+CMAKE_INSTALL_PREFIX =  In my case it is C:/Qt/5.12.5/msvc2017_64/lib/cmake to give you an example. This environment variable CMAKE_PREFIX_PATH is needed so that CMake knows where to look for Qt (
 ```
 
 Now you can click on "Configure" and "Generate" to generate a Visual Studio solution file and open it with Visual Studio. Then, click Build Solution, and a NOME3.exe should appear in the Build directory.
 
 If you get an error involving ANTLR, first make sure the file path is correct. Then, copy paste this file https://github.com/randyfan/NOME3/blob/master/CMake/Modules/ExternalAntlr4Cpp.cmake into your ExternalAntlr4Cpp.cmake.
+
+If you run into an issue with windeployqt.exe, make sure CMake was able to find it. Try providing the path manually. 
 
 Upon your first run of CMake, it may complain about Foundation does not contain a CMakeLists.txt file. This is because when you clone the repository, git does not by default clone all the submodules, so the Foundation subfolder is empty by default. You can either reclone the repo with git clone --recursive or run git submodule update --init --recursive. If you have further questions, read the top portion of this short tutorial on git submodules - https://www.vogella.com/tutorials/GitSubmodules/article.html.
 
@@ -90,3 +95,7 @@ This an example of running a simple cube .nom instance after following the steps
 
 # Running
 TBD
+
+# Useful stackoverflow posts
+https://stackoverflow.com/questions/65264658/unable-to-find-renderer-plugin-for-opengl
+https://stackoverflow.com/questions/53314957/trouble-deploying-qt-exe-for-windows
