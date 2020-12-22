@@ -34,7 +34,7 @@ To fix this, please download Qt directly:
 3. Scroll down and click "Download the Qt Online Installer"
 4. Download the installer and run it (should run automatically I think)
 5. Follow the setup instructions. However, when you to "Select Components" page, please select the follow (this is very important since 5.12.5 works):
-
+![](https://github.com/randyfan/Nome3/master/Docs/Qtsetup.png)
 
 # Compilation
 Open up the CMake GUI, and set it up like this:
