@@ -22,7 +22,7 @@ Now hopefully you are familiar with those package managers. Run the following co
 scoop install cmake
 vcpkg --triplet x64-windows install openmesh 
 vcpkg --triplet x64-windows install pugixml 
-<s>vcpkg --triplet x64-windows install qt5-base qt5-3d</s>  (Update 12/21/2020: the most recent qt5 package, 5.15 as of 12/21, is no longer compatible with NOME3. Please read below instructions to install Qt on Windows)
+vcpkg --triplet x64-windows install qt5-base qt5-3d  (Update 12/21/2020: the most recent qt5 package, 5.15 as of 12/21, is no longer compatible with NOME3. Please read below instructions to install Qt on Windows)
 
 git clone --recursive https://github.com/randyfan/NOME3
 ```
