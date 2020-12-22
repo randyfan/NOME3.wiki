@@ -19,11 +19,22 @@ Now hopefully you are familiar with those package managers. Run the following co
 
 ```
 scoop install cmake
-vcpkg --triplet x64-windows install qt5-base openmesh (this will take awhile)
-vcpkg --triplet x64-windows install pugixml (added to instructions on 9/22)
-vcpkg --triplet x64-windows install qt5-3d (added to instructions on 9/22. this will also take awhile to install)
+vcpkg --triplet x64-windows install openmesh 
+vcpkg --triplet x64-windows install pugixml 
+vcpkg --triplet x64-windows install qt5-base qt5-3d (Update 12/21/2020: the most recent qt5 package, 5.15 as of 12/21, is no longer compatible with NOME3. Please read below instructions on Qt installation)
+
 git clone --recursive https://github.com/randyfan/NOME3
 ```
+# Qt installation 
+Unfortunately, the more recent qt5 packages are not compatible with NOME3 (5.15 is confirmed to not work, not sure about the newer ones). Since vcpkg doesn't have a good version control, it essentially forces users to install the most recent, and thus incompatible version.
+
+To fix this, please download Qt directly:
+1. Go to https://www.qt.io/download
+2. Click on "Go open source" , which leads to: https://www.qt.io/download-open-source?hsCtaTracking=9f6a2170-a938-42df-a8e2-a9f0b1d6cdce%7C6cb0de4f-9bb5-4778-ab02-bfb62735f3e5
+3. Scroll down and click "Download the Qt Online Installer"
+4. Download the installer and run it (should run automatically I think)
+5. Follow the setup instructions. However, when you to "Select Components" page, please select the follow (this is very important since 5.12.5 works):
+
 
 # Compilation
 Open up the CMake GUI, and set it up like this:
